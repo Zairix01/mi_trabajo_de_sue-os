@@ -1,0 +1,70 @@
+body {
+    background-color: #f3f4f6;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#contenedor {
+    width: 80%;
+    margin: 20px auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #2a4365;
+}
+
+.resaltado {
+    color: #e53e3e;
+    font-weight: bold;
+}
+
+.razones, .requisitos {
+    margin-top: 20px;
+}
+
+ul {
+    background-color: #edf2f7;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #cbd5e0;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #2b6cb0;
+    color: white;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #718096;
+}
